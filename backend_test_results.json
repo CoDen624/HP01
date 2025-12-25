@@ -1,0 +1,93 @@
+{
+  "timestamp": "2025-12-25T08:46:01.615458",
+  "total_tests": 17,
+  "passed_tests": 17,
+  "success_rate": 100.0,
+  "results": [
+    {
+      "test": "Root API Endpoint",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Create User",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get User",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Sorting Questions",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Complete Sorting",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Generate Wand",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Complete Wand",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Potions Questions",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Transfiguration Questions",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Defense Against the Dark Arts Questions",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Herbology Questions",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Complete Class",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Buy Card Pack",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Card Collection",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get All Cards",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get House Leaderboard",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Get Student Leaderboard",
+      "success": true,
+      "details": "Status: 200"
+    }
+  ]
+}
