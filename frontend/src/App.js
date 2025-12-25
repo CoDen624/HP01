@@ -1,53 +1,34 @@
-import { useEffect } from "react";
 import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
+import "@/index.css";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
-
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
-  return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
+// Pages
+import AcceptanceLetter from "./pages/AcceptanceLetter";
+import Register from "./pages/Register";
+import Sorting from "./pages/Sorting";
+import Wand from "./pages/Wand";
+import Dashboard from "./pages/Dashboard";
+import Class from "./pages/Class";
+import Cards from "./pages/Cards";
+import Collection from "./pages/Collection";
+import Leaderboard from "./pages/Leaderboard";
 
 function App() {
   return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<AcceptanceLetter />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/sorting" element={<Sorting />} />
+        <Route path="/wand" element={<Wand />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/class/:className" element={<Class />} />
+        <Route path="/cards" element={<Cards />} />
+        <Route path="/collection" element={<Collection />} />
+        <Route path="/leaderboard" element={<Leaderboard />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
