@@ -1,0 +1,153 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "The Anti-AI Designer",
+    "mission": "Create a magical, immersive Hogwarts Simulator that breaks the 'SaaS' mold.",
+    "principles": [
+      "Fusion over Imitation: Mix medieval aesthetics with modern glassmorphism.",
+      "Emotion First: Every interaction should feel 'magical' and 'mysterious'.",
+      "Content is King: The narrative (letters, sorting) drives the design.",
+      "Zoom In: Focus on the details of the wand, the texture of the parchment.",
+      "Negative Space: Let the magic breathe."
+    ]
+  },
+  "theme": {
+    "name": "The Midnight Hogwarts",
+    "mode": "dark",
+    "emotional_archetype": "Jewel & Luxury (Mystery, Cinematic)",
+    "colors": {
+      "primary": "#2d1b4e",
+      "primary_foreground": "#ffd700",
+      "secondary": "#4a2c6b",
+      "secondary_foreground": "#e2e8f0",
+      "accent": "#ffd700",
+      "accent_foreground": "#2d1b4e",
+      "background": "#0f0a1e",
+      "foreground": "#e2e8f0",
+      "card": "rgba(45, 27, 78, 0.6)",
+      "card_foreground": "#e2e8f0",
+      "border": "rgba(255, 215, 0, 0.3)",
+      "input": "rgba(255, 255, 255, 0.1)",
+      "ring": "#ffd700",
+      "houses": {
+        "gryffindor": "#740001",
+        "slytherin": "#1a472a",
+        "ravenclaw": "#0e1a40",
+        "hufflepuff": "#ecb939"
+      }
+    },
+    "typography": {
+      "headings": {
+        "family": "Cinzel Decorative, cursive",
+        "weights": ["400", "700", "900"],
+        "usage": "All section titles, hero text, and magical announcements."
+      },
+      "body": {
+        "family": "Crimson Text, serif",
+        "weights": ["400", "600", "700"],
+        "usage": "Letters, descriptions, form inputs, and general text."
+      }
+    },
+    "visual_enhancers": {
+      "glassmorphism": "backdrop-blur-xl bg-purple-900/40 border border-yellow-500/20 shadow-[0_8px_32px_rgba(0,0,0,0.3)]",
+      "parchment": "bg-[url('https://images.unsplash.com/photo-1518893560155-b89cac6db0c7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxwYXJjaG1lbnQlMjBwYXBlciUyMHRleHR1cmV8ZW58MHx8fHdoaXRlfDE3NjY2NTE0NTV8MA&ixlib=rb-4.1.0&q=85')] bg-cover text-amber-900 shadow-lg rounded-sm",
+      "glow": "shadow-[0_0_15px_rgba(255,215,0,0.3)]",
+      "particles": "Use tsparticles for floating dust/magic motes in the background."
+    }
+  },
+  "layout_strategy": {
+    "dashboard": {
+      "type": "The Tetris Grid",
+      "grid_cols": "grid-cols-1 md:grid-cols-12",
+      "gap": "gap-6",
+      "rules": [
+        "Hero Stats (House Points): col-span-full md:col-span-8 row-span-2",
+        "Quick Actions (Wand/Spells): col-span-4 row-span-1",
+        "Notifications (Owl Post): col-span-4 row-span-2",
+        "Class Schedule: col-span-full md:col-span-4"
+      ]
+    },
+    "landing": {
+      "type": "Cinematic Center",
+      "rules": [
+        "Full screen hero with 'hogwarts castle night' background.",
+        "Floating 'Acceptance Letter' in the center.",
+        "Scroll reveals 'The Journey' (Sorting -> Wand -> Classes)."
+      ]
+    }
+  },
+  "components": {
+    "MagicalButton": {
+      "base": "relative overflow-hidden rounded-full px-8 py-3 font-cinzel font-bold transition-all duration-300",
+      "variants": {
+        "primary": "bg-gradient-to-r from-purple-600 to-indigo-600 text-white hover:scale-105 hover:shadow-[0_0_20px_rgba(147,51,234,0.5)] border border-purple-400/30",
+        "gold": "bg-gradient-to-r from-yellow-600 to-yellow-400 text-black hover:scale-105 hover:shadow-[0_0_20px_rgba(255,215,0,0.5)] border border-yellow-200/50"
+      }
+    },
+    "HouseCard": {
+      "structure": "flex flex-col items-center p-6 rounded-xl transition-all hover:-translate-y-2",
+      "styles": "bg-black/40 backdrop-blur-md border border-white/10 hover:border-white/30"
+    },
+    "SpellInput": {
+      "base": "bg-black/20 border-b-2 border-purple-500/50 focus:border-purple-400 text-xl font-crimson text-center placeholder:text-purple-300/30 outline-none transition-all w-full py-2"
+    }
+  },
+  "assets": {
+    "backgrounds": {
+      "castle_night": "https://images.unsplash.com/photo-1618944913480-b67ee16d7b77?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxob2d3YXJ0cyUyMGNhc3RsZSUyMG5pZ2h0fGVufDB8fHxibGFja3wxNzY2NjUxNDU0fDA&ixlib=rb-4.1.0&q=85",
+      "parchment_texture": "https://images.unsplash.com/photo-1518893560155-b89cac6db0c7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxwYXJjaG1lbnQlMjBwYXBlciUyMHRleHR1cmV8ZW58MHx8fHdoaXRlfDE3NjY2NTE0NTV8MA&ixlib=rb-4.1.0&q=85"
+    },
+    "objects": {
+      "wand_1": "https://images.unsplash.com/photo-1567184406952-9f6ba54cb614?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxtYWdpYyUyMHdhbmQlMjB3b29kfGVufDB8fHxibGFja3wxNzY2NjUxNDU2fDA&ixlib=rb-4.1.0&q=85",
+      "wand_2": "https://images.unsplash.com/photo-1572900145365-78a95d897e80?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHw0fHxtYWdpYyUyMHdhbmQlMjB3b29kfGVufDB8fHxibGFja3wxNzY2NjUxNDU2fDA&ixlib=rb-4.1.0&q=85"
+    },
+    "crests": {
+      "lion": "https://images.unsplash.com/photo-1569932057394-c752b271cf40?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxtZWRpZXZhbCUyMGxpb24lMjBjcmVzdCUyMHNoaWVsZHxlbnwwfHx8YmxhY2t8MTc2NjY1MTU2OXww&ixlib=rb-4.1.0&q=85",
+      "snake": "https://images.unsplash.com/photo-1603789766884-aef036cd3b5a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwxfHxtZWRpZXZhbCUyMGNuYWtlJTIwY3Jlc3QlMjBzaGllbGR8ZW58MHx8fGdyZWVufDE3NjY2NTE1NzB8MA&ixlib=rb-4.1.0&q=85",
+      "eagle": "https://images.unsplash.com/photo-1560847299-7f8ca0ec802a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxtZWRpZXZhbCUyMGVhZ2xlJTIwY3Jlc3QlMjBzaGllbGR8ZW58MHx8fGJsdWV8MTc2NjY1MTU3Mnww&ixlib=rb-4.1.0&q=85",
+      "badger": "https://images.pexels.com/photos/31373889/pexels-photo-31373889.jpeg"
+    },
+    "cards": {
+      "wizard_1": "https://images.unsplash.com/photo-1555113619-7ee4e3ee1231?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxmYW50YXN5JTIwd2l6YXJkJTIwcG9ydHJhaXQlMjBwYWludGluZ3xlbnwwfHx8YmxhY2t8MTc2NjY1MTU3Nnww&ixlib=rb-4.1.0&q=85",
+      "wizard_2": "https://images.unsplash.com/photo-1547809397-e2c7eea071fa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxmYW50YXN5JTIwd2l6YXJkJTIwcG9ydHJhaXQlMjBwYWludGluZ3xlbnwwfHx8YmxhY2t8MTc2NjY1MTU3Nnww&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-500 ease-out",
+    "animations": {
+      "float": "animate-bounce duration-[3000ms]",
+      "glow_pulse": "animate-pulse duration-[2000ms]",
+      "fade_in": "opacity-0 animate-[fadeIn_1s_ease-in_forwards]"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add '@import url(\"https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap\");' to index.css immediately.",
+    "2. TAILWIND CONFIG: Update tailwind.config.js to include the new colors and fonts ('Cinzel Decorative' as 'cinzel', 'Crimson Text' as 'crimson').",
+    "3. GLASSMORPHISM: Use the 'visual_enhancers.glassmorphism' class string for all main containers (Dashboard cards, Sidebar).",
+    "4. PARCHMENT: Use the 'visual_enhancers.parchment' style for the Acceptance Letter and Registration Form.",
+    "5. IMAGES: Use the provided asset URLs. Do not use placeholders.",
+    "6. SHADCN: Customize Shadcn components to remove the 'default' white/black look. Force them to use the 'card' color (rgba(45, 27, 78, 0.6)) and 'border' color (gold).",
+    "7. PARTICLES: Install 'react-tsparticles' and 'tsparticles' to add a subtle magical dust effect to the background.",
+    "8. TESTING: Add 'data-testid' to all interactive elements (buttons, inputs, cards)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms.",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style.",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use 'sonner' for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
